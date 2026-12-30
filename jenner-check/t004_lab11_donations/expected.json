@@ -1,0 +1,20 @@
+{
+  "_captured_at": "2026-12-30T05:00:00Z",
+  "_captured_run_id": "r_b8f7f37307ea48f0a3f318fee612ad70",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: The data set ORION.EMPLOYEE_DONATIONS has 6 observations and 7 variables.",
+    "NOTE: There were 6 observations read from the data set ORION.EMPLOYEE_DONATIONS.",
+    "NOTE: 1 observations with duplicate key values were deleted.",
+    "NOTE: The data set WORK.DONATIONS has 5 observations and 7 variables."
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

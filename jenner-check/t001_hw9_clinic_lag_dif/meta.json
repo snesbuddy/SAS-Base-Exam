@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_hw9_clinic_lag_dif",
+  "source_file": "HW9.sas",
+  "source_blob_sha": "0b1d17aecba6e0d32305195d1f642a386b80a98b",
+  "source_commit": "0cd9014048bfeb80de4fa159bc1e1db33a7079de",
+  "notes": "Textbook exercises 16-1 to 16-3 on LAG/DIF and retained first-visit values; script is byte-identical to the source."
+}

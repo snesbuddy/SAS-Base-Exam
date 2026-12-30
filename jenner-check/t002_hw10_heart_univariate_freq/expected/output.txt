@@ -1,0 +1,242 @@
+                                      PROC UNIVARIATE Stats for Height and Weight                                      1
+                                                                                04:32 Wednesday, December 30, 2026
+
+                                                The UNIVARIATE Procedure
+                                          Variable:  Height  (Height (inches))
+
+                                                        Moments
+
+                            N                          50    Sum Weights                 50
+                            Mean                    67.44    Sum Observations          3372
+                            Std Deviation      3.77104976    Variance            14.2208163
+                            Skewness           -0.0564139    Kurtosis            -1.1556537
+                            Uncorrected SS       228104.5    Corrected SS            696.82
+                            Coeff Variation     5.5917108    Std Error Mean      0.53330697
+
+
+                                               Basic Statistical Measures
+ 
+                                     Location                    Variability
+
+                                 Mean     67.44000     Std Deviation            3.77105
+                                 Median   67.75000     Variance                14.22082
+                                 Mode     68.00000     Range                   13.00000
+                                                       Interquartile Range      6.50000
+
+                         Note: The mode displayed is the smallest of 2 modes with a count of 3.
+
+
+                                               Tests for Location: Mu0=0
+ 
+                                    Test           -Statistic-    -----p Value------
+
+                                    Student's t    t  126.4563    Pr > |t|    <.0001
+                                    Sign           M        25    Pr >= |M|   <.0001
+                                    Signed Rank    S     637.5    Pr >= |S|   <.0001
+
+
+                                                Quantiles (Definition 5)
+ 
+                                                 Level         Quantile
+
+                                                 100% Max         74.00
+                                                 99%              74.00
+                                                 95%              73.00
+                                                 90%              72.50
+                                                 75% Q3           70.50
+                                                 50% Median       67.75
+                                                 25% Q1           64.00
+                                                 10%              62.25
+                                                 5%               61.50
+                                                 1%               61.00
+                                                 0% Min           61.00
+
+
+                                                  Extreme Observations
+ 
+                                          ----Lowest----        ----Highest---
+ 
+                                          Value      Obs        Value      Obs
+
+                                           61.0       36         72.5       50
+                                           61.0       10         73.0       13
+                                           61.5       23         73.0       46
+                                           62.0       45         73.5       35
+                                           62.0       17         74.0       18
+
+
+
+                                      PROC UNIVARIATE Stats for Height and Weight                                      2
+                                                                                04:32 Wednesday, December 30, 2026
+
+                                                The UNIVARIATE Procedure
+                                          Variable:  Weight  (Weight (pounds))
+
+                                                        Moments
+
+                            N                          50    Sum Weights                 50
+                            Mean                   173.26    Sum Observations          8663
+                            Std Deviation      24.6649466    Variance            608.359592
+                            Skewness            -0.435779    Kurtosis            -1.1469317
+                            Uncorrected SS        1530761    Corrected SS          29809.62
+                            Coeff Variation    14.2357997    Std Error Mean       3.4881502
+
+
+                                               Basic Statistical Measures
+ 
+                                     Location                    Variability
+
+                                 Mean     173.2600     Std Deviation           24.66495
+                                 Median   180.0000     Variance               608.35959
+                                 Mode     195.0000     Range                   82.00000
+                                                       Interquartile Range     45.00000
+
+                         Note: The mode displayed is the smallest of 2 modes with a count of 3.
+
+
+                                               Tests for Location: Mu0=0
+ 
+                                    Test           -Statistic-    -----p Value------
+
+                                    Student's t    t  49.67103    Pr > |t|    <.0001
+                                    Sign           M        25    Pr >= |M|   <.0001
+                                    Signed Rank    S     637.5    Pr >= |S|   <.0001
+
+
+                                                Quantiles (Definition 5)
+ 
+                                                 Level         Quantile
+
+                                                 100% Max         210.0
+                                                 99%              210.0
+                                                 95%              205.0
+                                                 90%              201.0
+                                                 75% Q3           195.0
+                                                 50% Median       180.0
+                                                 25% Q1           150.0
+                                                 10%              135.5
+                                                 5%               132.0
+                                                 1%               128.0
+                                                 0% Min           128.0
+
+
+                                                  Extreme Observations
+ 
+                                          ----Lowest----        ----Highest---
+ 
+                                          Value      Obs        Value      Obs
+
+                                            128       33          202       29
+                                            130        7          204       47
+                                            132       26          205       21
+                                            134       48          208       34
+                                            135       15          210       14
+
+
+                                        Summary Data from SASHELP Heart Data Set                                       3
+                                                                                04:32 Wednesday, December 30, 2026
+
+                                                   The FREQ Procedure
+
+                                           Table 1 of Weight_Status by Status
+                                               Controlling for Sex=Female
+
+                                          Weight_Status(Weight status)
+                                                     Status(Vital status)
+
+                                          Frequency |
+                                          Percent   |
+                                          Row Pct   |
+                                          Col Pct   |Alive   |Dead    |  Total
+                                          ----------+--------+--------+
+                                          Normal    |     11 |      0 |     11
+                                                    |  61.11 |   0.00 |  61.11
+                                                    | 100.00 |   0.00 |
+                                                    | 100.00 |   0.00 |
+                                          ----------+--------+--------+
+                                          Overweight|      0 |      7 |      7
+                                                    |   0.00 |  38.89 |  38.89
+                                                    |   0.00 | 100.00 |
+                                                    |   0.00 | 100.00 |
+                                          ----------+--------+--------+
+                                          Total           11        7       18
+                                                       61.11    38.89   100.00
+
+                                   Statistics for Table 1 of Weight_Status by Status
+                                               Controlling for Sex=Female
+
+                                 Statistic                     DF       Value      Prob
+                                 ------------------------------------------------------
+                                 Chi-Square                     1     18.0000    <.0001
+                                 Likelihood Ratio Chi-Square    1     24.0569    <.0001
+                                 Continuity Adj. Chi-Square     1     14.0381    0.0002
+                                 Mantel-Haenszel Chi-Square     1     17.0000    <.0001
+                                 Phi Coefficient                       1.0000
+                                 Contingency Coefficient               0.7071
+                                 Cramer's V                            1.0000
+
+                                  WARNING: 75% of the cells have expected counts less
+                                           than 5. Chi-Square may not be a valid test.
+
+
+                                           Fisher's Exact Test
+                                           ----------------------------------
+                                           Cell (1,1) Frequency (F)        11
+                                           Left-sided Pr <= F          1.0000
+                                           Right-sided Pr >= F         <.0001
+
+                                           Table Probability (P)       <.0001
+                                           Two-sided Pr <= P           <.0001
+
+                                                    Sample Size = 18
+
+
+                                           Table 2 of Weight_Status by Status
+                                                Controlling for Sex=Male
+
+                                          Weight_Status(Weight status)
+                                                     Status(Vital status)
+
+                                          Frequency |
+                                          Percent   |
+                                          Row Pct   |
+                                          Col Pct   |Alive   |Dead    |  Total
+                                          ----------+--------+--------+
+                                          Normal    |     13 |      3 |     16
+                                                    |  40.63 |   9.38 |  50.00
+                                                    |  81.25 |  18.75 |
+                                                    |  81.25 |  18.75 |
+                                          ----------+--------+--------+
+                                          Overweight|      3 |     13 |     16
+                                                    |   9.38 |  40.63 |  50.00
+                                                    |  18.75 |  81.25 |
+                                                    |  18.75 |  81.25 |
+                                          ----------+--------+--------+
+                                          Total           16       16       32
+                                                       50.00    50.00   100.00
+
+                                   Statistics for Table 2 of Weight_Status by Status
+                                                Controlling for Sex=Male
+
+                                 Statistic                     DF       Value      Prob
+                                 ------------------------------------------------------
+                                 Chi-Square                     1     12.5000    0.0004
+                                 Likelihood Ratio Chi-Square    1     13.4765    0.0002
+                                 Continuity Adj. Chi-Square     1     10.1250    0.0015
+                                 Mantel-Haenszel Chi-Square     1     12.1094    0.0005
+                                 Phi Coefficient                       0.6250
+                                 Contingency Coefficient               0.5300
+                                 Cramer's V                            0.6250
+
+
+                                           Fisher's Exact Test
+                                           ----------------------------------
+                                           Cell (1,1) Frequency (F)        13
+                                           Left-sided Pr <= F          1.0000
+                                           Right-sided Pr >= F         0.0005
+
+                                           Table Probability (P)       0.0005
+                                           Two-sided Pr <= P           0.0011
+
+                                                    Sample Size = 32
+

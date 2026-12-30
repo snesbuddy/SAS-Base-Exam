@@ -1,0 +1,7 @@
+{
+  "bundle": "t003_lab7_orion_staff_supplier_customer",
+  "source_file": "Lab7.sas",
+  "source_blob_sha": "7f338eacdbec3f02daed43d116389ad5029a3c46",
+  "source_commit": "0cd9014048bfeb80de4fa159bc1e1db33a7079de",
+  "notes": "Orion lab 7 DATA steps; ORION library replaced by a small sample set in autoexec.sas and the ODS PDF path made relative; analysis statements unchanged."
+}

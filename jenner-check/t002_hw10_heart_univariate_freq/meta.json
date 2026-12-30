@@ -1,0 +1,7 @@
+{
+  "bundle": "t002_hw10_heart_univariate_freq",
+  "source_file": "Hw10.sas",
+  "source_blob_sha": "d887def23ec341d72877617862baa52c3d9071d7",
+  "source_commit": "0cd9014048bfeb80de4fa159bc1e1db33a7079de",
+  "notes": "PROC UNIVARIATE and a three-way PROC FREQ with chisq on sashelp.heart; script is byte-identical to the source."
+}

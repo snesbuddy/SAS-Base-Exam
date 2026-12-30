@@ -1,0 +1,254 @@
+1          /* cap input rows for the captured run */
+2          options obs=100;
+NOTE: Option OBS changed to 100.
+3
+4          /* sample stand-in for the course ORION library */
+5          libname orion ".";
+NOTE: Libref ORION was successfully assigned as follows:
+      Engine:        PARQUET
+      Physical Name: /tmp/work/r_36e72726002842759b338690785d45c2
+6          data orion.staff;
+7          	input Employee_ID Birth_Date :date9. Salary;
+8          	format Birth_Date date9.;
+9          datalines;
+15         ;
+
+NOTE: The data set ORION.STAFF has 5 observations and 3 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+16         data orion.supplier;
+17         	input Supplier_ID Supplier_Name :$20. Country :$2.;
+18         datalines;
+24         ;
+
+NOTE: The data set ORION.SUPPLIER has 5 observations and 3 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+25         data orion.customer_dim;
+26         	input Customer_FirstName :$10. Customer_LastName :$10. Customer_BirthDate :date9. Customer_Age;
+27         	format Customer_BirthDate date9.;
+28         datalines;
+34         ;
+
+NOTE: The data set ORION.CUSTOMER_DIM has 5 observations and 4 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+35         data orion.orders;
+36         	input Order_ID Employee_ID Customer_ID Order_Type Order_Date :date9.;
+37         	format Order_Date date9.;
+38         datalines;
+43         ;
+44
+
+NOTE: The data set ORION.ORDERS has 4 observations and 5 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+45         /*Lab problem 1*/
+46
+47         data increase;
+48         	set orion.staff;
+49         	Increase=Salary*0.10;
+50         	NewSalary=sum(Salary,Increase);
+51         	BdayQtr=qtr(Birth_Date);
+52         	keep Employee_ID Birth_Date Salary Increase NewSalary BdayQtr;
+53         	format Salary Increase NewSalary comma8.;
+54         run;
+
+NOTE: There were 5 observations read from the data set ORION.STAFF.
+NOTE: The data set WORK.INCREASE has 5 observations and 6 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+55
+56         proc print data=increase label;
+57         run;
+
+NOTE: There were 5 observations read from the data set WORK.INCREASE.
+NOTE: PROCEDURE PRINT used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+58
+59
+60         /*Lab Problem 3*/
+61
+62         data work.region;
+63         	set orion.supplier;
+64         	length Region $ 17;
+65         	if Country in ('CA','US') then do;
+66         		Discount=0.10;
+67         		DiscountType='Required';
+68         		Region='North America';
+69         	end;
+70         	else do;
+71         		Discount=0.05;
+72         		DiscountType='Optional';
+73         		Region='Not North America';
+74         	end;
+75         	keep Supplier_Name Country Discount DiscountType Region;
+76         run;
+
+NOTE: There were 5 observations read from the data set ORION.SUPPLIER.
+NOTE: The data set WORK.REGION has 5 observations and 5 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+77
+78
+79         proc sort data=work.region;
+80         	by Country;
+81         run;
+NOTE: There were 5 observations read from the data set WORK.REGION.
+NOTE: The data set WORK.REGION has 5 observations and 5 variables.
+NOTE: PROCEDURE SORT used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.01 seconds
+      
+
+82
+83         proc print data=work.region;
+84         run;
+
+NOTE: There were 5 observations read from the data set WORK.REGION.
+NOTE: PROCEDURE PRINT used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+85
+86
+87         /*Lab Problem 4*/
+88
+89         data work.season;
+90         	set orion.customer_dim;
+91         	length Promo2 $ 6;
+92         	Quarter=qtr(Customer_BirthDate);
+93         	if Quarter=1 then Promo='Winter';
+94         	else if Quarter=2 then Promo='Spring';
+95         	else if Quarter=3 then Promo='Summer';
+96         	else if Quarter=4 then Promo='Fall';
+97         	if Customer_Age>=18 and Customer_Age<=25 then Promo2='YA';
+98         	else if Customer_Age>=65 then Promo2='Senior';
+99         	keep Customer_FirstName Customer_LastName Customer_BirthDate Promo Customer_Age Promo2;
+100        run;
+
+NOTE: There were 5 observations read from the data set ORION.CUSTOMER_DIM.
+NOTE: The data set WORK.SEASON has 5 observations and 6 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+101
+102        proc print data=work.season;
+103        	var Customer_FirstName Customer_LastName Customer_BirthDate Promo Customer_Age Promo2;
+104        run;
+
+NOTE: There were 5 observations read from the data set WORK.SEASON.
+NOTE: PROCEDURE PRINT used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+105
+106
+107        proc print data=work.season;
+108        	where Promo2='Senior';
+109        	var Customer_FirstName Customer_LastName Customer_BirthDate Promo Customer_Age Promo2;
+110        run;
+
+NOTE: There were 2 observations read from the data set WORK.SEASON.
+      WHERE Promo2='Senior';
+NOTE: PROCEDURE PRINT used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+111
+112
+113        /*Lab Problem 5*/
+114
+115        data work.ordertype;
+116        	set orion.orders;
+117        	length Type $ 13 SaleAds $ 5;
+118        	DayOfWeek=weekday (Order_Date);
+119        	if Order_Type=1 then
+120        		Type='Retail Sale';
+121        	else if Order_Type=2 then do;
+122        		Type='Catalog Sale';
+123        		SaleAds='Mail';
+124        	end;
+125        	else if Order_Type=3 then do;
+126        		Type='Internet Sale';
+127        		SaleAds='Email';
+128        	end;
+129        	drop Order_Type Employee_ID Customer_ID;
+130        run;
+
+NOTE: There were 4 observations read from the data set ORION.ORDERS.
+NOTE: The data set WORK.ORDERTYPE has 4 observations and 5 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+131
+132
+133        proc sort data=work.ordertype;
+134        	by SaleAds;
+135        run;
+NOTE: There were 4 observations read from the data set WORK.ORDERTYPE.
+NOTE: The data set WORK.ORDERTYPE has 4 observations and 5 variables.
+NOTE: PROCEDURE SORT used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+136
+137        proc print data=work.ordertype;
+138        run;
+
+NOTE: There were 4 observations read from the data set WORK.ORDERTYPE.
+NOTE: PROCEDURE PRINT used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+139
+140        ods pdf file = "Lab7Question10.pdf" startpage=no;
+141
+142        goptions reset=all;
+NOTE: GOPTIONS reset to defaults (RESET=ALL).
+143
+144        proc print data=work.ordertype;
+145        run;
+
+NOTE: There were 4 observations read from the data set WORK.ORDERTYPE.
+NOTE: PROCEDURE PRINT used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+146
+147        Quit;run;
+148
+149        ods pdf close;
+NOTE: ODS PDF: rendering images at 150 DPI.
+NOTE: ODS PDF: wrote report to /tmp/work/r_36e72726002842759b338690785d45c2/Lab7Question10.pdf.

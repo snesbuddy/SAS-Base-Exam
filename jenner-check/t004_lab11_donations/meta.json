@@ -1,0 +1,7 @@
+{
+  "bundle": "t004_lab11_donations",
+  "source_file": "Lab11.sas",
+  "source_blob_sha": "a77b17eba5db6a76c59a617d104b79467e0f7eb2",
+  "source_commit": "0cd9014048bfeb80de4fa159bc1e1db33a7079de",
+  "notes": "Orion lab 11 donations exercises; ORION.EMPLOYEE_DONATIONS replaced by a small sample in autoexec.sas; one stray open-code ARRAY statement outside any DATA step (line 61) omitted; everything else unchanged."
+}

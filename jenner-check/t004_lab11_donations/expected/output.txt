@@ -1,0 +1,265 @@
+                                                   The Jenner System            04:32 Wednesday, December 30, 2026     1
+
+                            Employee_
+                     Obs        ID       Qtr1    Qtr2    Qtr3    Qtr4    Recipients        Paid_By
+
+                      1       120265       .       .       .       .                       Monthly
+                      2       120267      15      15      15      15     Cancer_Society    Monthly
+                      3       120269      20      20      20      20     Cancer_Society    Monthly
+                      4       120660       .      10       .      10     Cancer_Society    Monthly
+                      5       120670       .       .      30      30     Red_Cross         Monthly
+
+
+                                                   The Jenner System            04:32 Wednesday, December 30, 2026     2
+
+                            Employee_
+                     Obs        ID       Qtr1    Qtr2    Qtr3    Qtr4    Recipients        Paid_By
+
+                      1       120265       .       .       .       .                       Monthly
+                      2       120267      15      15      15      15     Cancer_Society    Monthly
+                      3       120269      20      20      20      20     Cancer_Society    Monthly
+                      4       120660       .      10       .      10     Cancer_Society    Monthly
+                      5       120670       .       .      30      30     Red_Cross         Monthly
+
+
+                                                   The Jenner System            04:32 Wednesday, December 30, 2026     3
+
+                            Employee_
+                     Obs        ID       Qtr1    Qtr2    Qtr3    Qtr4    Recipients        Paid_By
+
+                      1       120267      $15     15      15      15     Cancer_Society    Monthly
+                      2       120269      $20     20      20      20     Cancer_Society    Monthly
+                      3       120660      $25     25      25      25     Red_Cross         Monthly
+
+
+                                                   The Jenner System            04:32 Wednesday, December 30, 2026     4
+
+                                                  The MEANS Procedure
+
+                                            Variable       N            Mean
+                                            --------------------------------
+                                            Employee_ID    3       120398.67
+                                            Qtr1           3      20.0000000
+                                            Qtr2           3      20.0000000
+                                            Qtr3           3      20.0000000
+                                            Qtr4           3      20.0000000
+                                            --------------------------------
+
+
+                                                   The Jenner System            04:32 Wednesday, December 30, 2026     5
+
+                                                The UNIVARIATE Procedure
+                                                    Variable:  Qtr1
+
+                                                        Moments
+
+                            N                           3    Sum Weights                  3
+                            Mean                       20    Sum Observations            60
+                            Std Deviation               5    Variance                    25
+                            Skewness                    0    Kurtosis                     .
+                            Uncorrected SS           1250    Corrected SS                50
+                            Coeff Variation            25    Std Error Mean      2.88675135
+
+
+                                               Basic Statistical Measures
+ 
+                                     Location                    Variability
+
+                                 Mean     20.00000     Std Deviation            5.00000
+                                 Median   20.00000     Variance                25.00000
+                                 Mode       .          Range                   10.00000
+                                                       Interquartile Range     10.00000
+
+
+                                               Tests for Location: Mu0=0
+ 
+                                    Test           -Statistic-    -----p Value------
+
+                                    Student's t    t  6.928203    Pr > |t|    0.0202
+                                    Sign           M       1.5    Pr >= |M|   0.2500
+                                    Signed Rank    S         3    Pr >= |S|   0.2500
+
+
+                                                Quantiles (Definition 5)
+ 
+                                                 Level         Quantile
+
+                                                 100% Max           $25
+                                                 99%                $25
+                                                 95%                $25
+                                                 90%                $25
+                                                 75% Q3             $25
+                                                 50% Median         $20
+                                                 25% Q1             $15
+                                                 10%                $15
+                                                 5%                 $15
+                                                 1%                 $15
+                                                 0% Min             $15
+
+
+                                                  Extreme Observations
+ 
+                                          ----Lowest----        ----Highest---
+ 
+                                          Value      Obs        Value      Obs
+
+                                            $15        1          $15        1
+                                            $20        2          $20        2
+                                            $25        3          $25        3
+
+
+                                                   The Jenner System            04:32 Wednesday, December 30, 2026     6
+
+                              Employee_
+                       Obs        ID       Qtr1    Qtr2    Qtr3    Qtr4    Recipients    Paid_By
+
+                        3       120660      $25     25      25      25     Red_Cross     Monthly
+
+
+                                                   The Jenner System            04:32 Wednesday, December 30, 2026     7
+
+                                                   The FREQ Procedure
+
+                                                                    Cumulative    Cumulative
+                            Employee_ID    Frequency     Percent     Frequency      Percent
+                            ----------------------------------------------------------------
+                                 120267           1       33.33             1        33.33
+                                 120269           1       33.33             2        66.67
+                                 120660           1       33.33             3       100.00
+
+                                                                Cumulative    Cumulative
+                               Qtr1    Frequency     Percent     Frequency      Percent
+                               ---------------------------------------------------------
+                               $15            1       33.33             1        33.33
+                               $20            1       33.33             2        66.67
+                               $25            1       33.33             3       100.00
+
+                                                                Cumulative    Cumulative
+                               Qtr2    Frequency     Percent     Frequency      Percent
+                               ---------------------------------------------------------
+                                 15           1       33.33             1        33.33
+                                 20           1       33.33             2        66.67
+                                 25           1       33.33             3       100.00
+
+                                                                Cumulative    Cumulative
+                               Qtr3    Frequency     Percent     Frequency      Percent
+                               ---------------------------------------------------------
+                                 15           1       33.33             1        33.33
+                                 20           1       33.33             2        66.67
+                                 25           1       33.33             3       100.00
+
+                                                                Cumulative    Cumulative
+                               Qtr4    Frequency     Percent     Frequency      Percent
+                               ---------------------------------------------------------
+                                 15           1       33.33             1        33.33
+                                 20           1       33.33             2        66.67
+                                 25           1       33.33             3       100.00
+
+                                                                     Cumulative    Cumulative
+                          Recipients        Frequency     Percent     Frequency      Percent
+                          -------------------------------------------------------------------
+                          Cancer_Society           2       66.67             2        66.67
+                          Red_Cross                1       33.33             3       100.00
+
+                                                                  Cumulative    Cumulative
+                              Paid_By    Frequency     Percent     Frequency      Percent
+                              ------------------------------------------------------------
+                              Monthly           3      100.00             3       100.00
+
+                                                   The Jenner System            04:32 Wednesday, December 30, 2026     8
+
+           Employee_
+     Obs       ID      Qtr1   Qtr2   Qtr3   Qtr4   Recipients       Paid_By   Match1   Match2   Match3   Match4   i
+
+      1      120265      0      0      0      0                     Monthly     0.0      0.0      0.0      0.0    5
+      2      120267     15     15     15     15    Cancer_Society   Monthly     7.5      7.5      7.5      7.5    5
+      3      120269     20     20     20     20    Cancer_Society   Monthly    10.0     10.0     10.0     10.0    5
+      4      120660      0     10      0     10    Cancer_Society   Monthly     0.0      5.0      0.0      5.0    5
+      5      120660     25     25     25     25    Red_Cross        Monthly    12.5     12.5     12.5     12.5    5
+      6      120670      0      0     30     30    Red_Cross        Monthly     0.0      0.0     15.0     15.0    5
+
+
+                                                   The Jenner System            04:32 Wednesday, December 30, 2026     9
+
+                                                 The COMPARE Procedure
+                               Comparison of WORK.CHARITYPERQTR with WORK.CHARITY_PERQTR
+                                                     (Method=EXACT)
+
+                                                   Data Set Summary
+
+                         Dataset                       Created          Modified  NVar    NObs
+
+                         WORK.CHARITYPERQTR   30DEC26:04:32:29  30DEC26:04:32:29    12       6
+                         WORK.CHARITY_PERQTR  30DEC26:04:32:29  30DEC26:04:32:29    12       6
+
+
+                                                   Variables Summary
+
+                                           Number of Variables in Common: 12.
+
+
+                                                  Observation Summary
+
+                                             Observation      Base  Compare
+
+                                             First Obs           1        1
+                                             Last  Obs           6        6
+
+                       Number of Observations in Common: 6.
+                       Total Number of Observations Read from WORK.CHARITYPERQTR: 6.
+                       Total Number of Observations Read from WORK.CHARITY_PERQTR: 6.
+
+                       Number of Observations with Some Compared Variables Unequal: 0.
+                       Number of Observations with All Compared Variables Equal: 6.
+
+                       NOTE: No unequal values were found. All values compared are exactly equal.
+
+                                                   The Jenner System            04:32 Wednesday, December 30, 2026    10
+
+       Employee_                                                                           Company Annual
+   Obs     ID    Qtr1 Qtr2 Qtr3 Qtr4 Recipients     Paid_By Match1 Match2 Match3 Match4 i Donation   Emp  Annualtotal
+
+    1    120265    0    0    0    0                 Monthly   0.0    0.0    0.0    0.0  5     0        0        0
+    2    120267   15   15   15   15  Cancer_Society Monthly   7.5    7.5    7.5    7.5  5    30       60       90
+    3    120269   20   20   20   20  Cancer_Society Monthly  10.0   10.0   10.0   10.0  5    40       80      120
+    4    120660    0   10    0   10  Cancer_Society Monthly   0.0    5.0    0.0    5.0  5    10       20       30
+    5    120660   25   25   25   25  Red_Cross      Monthly  12.5   12.5   12.5   12.5  5    50      100      150
+    6    120670    0    0   30   30  Red_Cross      Monthly   0.0    0.0   15.0   15.0  5    30       60       90
+
+
+                                                   The Jenner System            04:32 Wednesday, December 30, 2026    11
+
+                                                  The MEANS Procedure
+
+                                            Analysis Variable : Annualtotal
+
+                                                               Sum
+                                                      ------------
+                                                       480.0000000
+                                                      ------------
+
+
+                                                   The Jenner System            04:32 Wednesday, December 30, 2026    12
+
+       Employee_                                                                           Company Annual
+   Obs     ID    Qtr1 Qtr2 Qtr3 Qtr4 Recipients     Paid_By Match1 Match2 Match3 Match4 i Donation   Emp  Annualtotal
+
+    1    120265    0    0    0    0                 Monthly   0.0    0.0    0.0    0.0  5    0.0      0        0.0
+    2    120267   15   15   15   15  Cancer_Society Monthly   7.5    7.5    7.5    7.5  5    7.5     15       22.5
+    3    120269   20   20   20   20  Cancer_Society Monthly  10.0   10.0   10.0   10.0  5   10.0     20       30.0
+    4    120660    0   10    0   10  Cancer_Society Monthly   0.0    5.0    0.0    5.0  5    5.0     10       15.0
+    5    120660   25   25   25   25  Red_Cross      Monthly  12.5   12.5   12.5   12.5  5   12.5     25       37.5
+    6    120670    0    0   30   30  Red_Cross      Monthly   0.0    0.0   15.0   15.0  5   15.0     30       45.0
+
+
+                                                   The Jenner System            04:32 Wednesday, December 30, 2026    13
+
+                                                  The MEANS Procedure
+
+                                            Analysis Variable : Annualtotal
+
+                                                               Sum
+                                                      ------------
+                                                       150.0000000
+                                                      ------------
+

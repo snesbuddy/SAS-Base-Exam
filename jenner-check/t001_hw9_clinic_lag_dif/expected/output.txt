@@ -1,0 +1,32 @@
+                                               Listing of Data Set Clinic       04:32 Wednesday, December 30, 2026     1
+
+                                                     Heart_              Diff_     Diff_
+                                     Date    Subj     Rate     Weight      HR     Weight
+
+                                01OCT2015    001       68        150        2         2
+                                05NOV2015    001       72        152        4         2
+                                25MAY2015    003       78        190       -2       -10
+                                25JUN2015    003       75        185       -3        -5
+                                20AUG2015    003       70        179       -5        -6
+
+
+                                               Listing of Data Set Clinic       04:32 Wednesday, December 30, 2026     2
+
+                                     Heart_                First_      First_      N_         Diff_       Diff_
+         Obs         Date    Subj     Rate     Weight    Heart_Rate    Weight    Visits    Heart_Rate    Weight
+
+          1     05NOV2015    001       72        152         66          148        3            6           4
+          2     20AUG2015    003       70        179         80          200        4          -10         -21
+
+
+                                               Listing of Data Set Clinic       04:32 Wednesday, December 30, 2026     3
+
+                                                             Last
+                                                      Obs      X
+
+                                                       1       0
+                                                       2       6
+                                                       3       0
+                                                       4       7
+                                                       5      10
+

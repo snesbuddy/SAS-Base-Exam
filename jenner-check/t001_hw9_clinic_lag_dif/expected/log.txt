@@ -1,0 +1,138 @@
+1          /* cap input rows for the captured run */
+2          options obs=100;
+NOTE: Option OBS changed to 100.
+3
+4          /*Problem 16-1*/
+5
+6          data Clinic;
+7          	informat Date mmddyy10. Subj $3.;
+8          	input Subj Date Heart_Rate Weight;
+9          	format Date date9.;
+10         datalines;
+19         ;
+20
+
+NOTE: The data set WORK.CLINIC has 8 observations and 4 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+21         proc sort data = Clinic;
+22         	by Subj Date;
+23         run;
+NOTE: There were 8 observations read from the data set WORK.CLINIC.
+NOTE: The data set WORK.CLINIC has 8 observations and 4 variables.
+NOTE: PROCEDURE SORT used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+24
+25         data Diff;
+26         	set work.clinic;
+27         	by Subj;
+28         	if first.Subj and last.Subj then delete;
+29         	Diff_HR = Heart_Rate - lag(Heart_Rate);
+30         	Diff_Weight = dif(Weight);
+31         	if not first.Subj then output;
+32         run;
+NOTE: Missing values were generated as a result of performing an operation on missing values.
+      Each place is given by: (Number of times) at (Line):(Column).
+      1 at 29:23
+
+NOTE: There were 8 observations read from the data set WORK.CLINIC.
+NOTE: The data set WORK.DIFF has 5 observations and 6 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+33         title "Listing of Data Set Clinic";
+34         proc print data=Diff noobs;
+35         run;
+
+NOTE: There were 5 observations read from the data set WORK.DIFF.
+NOTE: PROCEDURE PRINT used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+36
+37         /*Problem 16-2*/
+38
+39         proc sort data=Clinic;
+40         by Subj Date;
+41         run;
+NOTE: There were 8 observations read from the data set WORK.CLINIC.
+NOTE: The data set WORK.CLINIC has 8 observations and 4 variables.
+NOTE: PROCEDURE SORT used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+42
+43         data Prob2;
+44         set Clinic;
+45         by Subj;
+46         retain First_Heart_Rate First_Weight;
+47         if first.Subj and last.Subj then delete;
+48
+49         if first.Subj then
+50             do;
+51                 N_Visits = 0;
+52                 First_Heart_Rate = Heart_Rate;
+53                 First_Weight = Weight;
+54             end;
+55
+56         N_Visits + 1;
+57
+58         if last.Subj then do;
+59                 Diff_Heart_Rate = Heart_Rate - First_Heart_Rate;
+60                 Diff_Weight = Weight - First_Weight;
+61                 output;
+62                 end;
+63         run;
+
+NOTE: There were 8 observations read from the data set WORK.CLINIC.
+NOTE: The data set WORK.PROB2 has 2 observations and 9 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.02 seconds
+      cpu time            0.02 seconds
+      
+
+64
+65         proc print data=work.prob2;
+66         run;
+
+NOTE: There were 2 observations read from the data set WORK.PROB2.
+NOTE: PROCEDURE PRINT used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+67
+68
+69         /*Problem 16-3*/
+70
+71         data predictions;
+72         	input Obs LastX;
+73         datalines;
+79         ;
+80
+
+NOTE: The data set WORK.PREDICTIONS has 5 observations and 2 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+81         proc print data=work.predictions noobs;
+82         run;
+
+NOTE: There were 5 observations read from the data set WORK.PREDICTIONS.
+NOTE: PROCEDURE PRINT used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+

@@ -1,0 +1,68 @@
+                                                   The Jenner System            04:32 Wednesday, December 30, 2026     1
+
+                              Employee_       Birth_                                 New    Bday
+                       Obs        ID            Date      Salary    Increase      Salary     Qtr
+
+                        1       120101     18AUG1979     163,040      16,304     179,344      3
+                        2       120102     11AUG1974     108,255      10,826     119,081      3
+                        3       120103     22JAN1959      87,975       8,798      96,773      1
+                        4       120104     11MAY1989      46,230       4,623      50,853      2
+                        5       120105     27FEB1964      27,110       2,711      29,821      1
+
+
+                                                   The Jenner System            04:32 Wednesday, December 30, 2026     2
+
+                                                                                             Discount
+                  Obs    Supplier_Name           Country    Region               Discount      Type
+
+                   1     Top_Sports                CA       North America          0.10      Required
+                   2     Scandinavian_Clothin      DK       Not North America      0.05      Optional
+                   3     Sportico                  ES       Not North America      0.05      Optional
+                   4     Petterson_AB              SE       Not North America      0.05      Optional
+                   5     Prime_Sports              US       North America          0.10      Required
+
+
+                                                   The Jenner System            04:32 Wednesday, December 30, 2026     3
+
+                      Customer_First    Customer_Last    Customer_Birth              Customer_
+               Obs         Name             Name              Date         Promo        Age       Promo2
+
+                1        Kyle             Rosales           03JAN1990      Winter        19       YA
+                2        Wilma            Yeargan           15APR1960      Spring        66       Senior
+                3        Sandrina         Stephano          29JUL1980      Summer        46
+                4        Cornelia         Krahl             12NOV1950      Fall          76       Senior
+                5        Markus           Sepke             20FEB2000      Winter        26
+
+
+                                                   The Jenner System            04:32 Wednesday, December 30, 2026     4
+
+                      Customer_First    Customer_Last    Customer_Birth              Customer_
+               Obs         Name             Name              Date         Promo        Age       Promo2
+
+                2        Wilma             Yeargan          15APR1960      Spring        66       Senior
+                4        Cornelia          Krahl            12NOV1950      Fall          76       Senior
+
+
+                                                   The Jenner System            04:32 Wednesday, December 30, 2026     5
+
+                                                                                       Day
+                                     Order_       Order_                     Sale      Of
+                              Obs      ID           Date        Type          Ads     Week
+
+                               1        1      11JAN2007    Retail Sale                 5
+                               2        4      21APR2007    Retail Sale                 7
+                               3        3      03MAR2007    Internet Sale    Email      7
+                               4        2      15FEB2007    Catalog Sale     Mail       5
+
+
+                                                                                04:32 Wednesday, December 30, 2026     6
+
+                                                                                       Day
+                                     Order_       Order_                     Sale      Of
+                              Obs      ID           Date        Type          Ads     Week
+
+                               1        1      11JAN2007    Retail Sale                 5
+                               2        4      21APR2007    Retail Sale                 7
+                               3        3      03MAR2007    Internet Sale    Email      7
+                               4        2      15FEB2007    Catalog Sale     Mail       5
+
